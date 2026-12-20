@@ -1,0 +1,37 @@
+/* invoapi E-Rechnung – admin styles for the WooCommerce → Settings → E-Rechnung tab. */
+
+/* Invoice list and create sub-tabs */
+.invoapi-list { margin: 8px 0 24px; max-width: 1400px; }
+.invoapi-toolbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin: 4px 0 8px; }
+.invoapi-toolbar .subsubsub { float: none; margin: 0; }
+.invoapi-toolbar .search-box { float: none; margin: 0; display: flex; gap: 6px; }
+.invoapi-toolbar .search-box input { width: 240px; }
+.invoapi-table .column-primary { width: 24%; }
+.invoapi-table .col-order { width: 9%; }
+.invoapi-table .col-date { width: 12%; }
+.invoapi-table .col-amount { width: 9%; text-align: right; }
+.invoapi-table .col-status { width: 11%; }
+.invoapi-table td { vertical-align: top; }
+.invoapi-table .invoapi-format { margin-left: 6px; color: #646970; font-size: 12px; }
+.invoapi-table .row-actions { padding-top: 4px; }
+.invoapi-pill { display: inline-flex; line-height: 2.2; border-radius: 4px; padding: 0 9px; font-size: 12px; background: #e5e5e5; color: #454545; }
+.invoapi-pill-valid { background: #c6e1c6; color: #2c4700; }
+.invoapi-pill-invalid { background: #f8dda7; color: #573b00; }
+.invoapi-pill-error { background: #eba3a3; color: #761919; }
+.invoapi-create { margin-top: 12px; padding: 12px 16px; background: #fff; border: 1px solid #c3c4c7; box-shadow: 0 1px 1px rgba(0, 0, 0, .04); max-width: 640px; }
+.invoapi-create h3 { margin: 0 0 4px; font-size: 14px; }
+.invoapi-create p { margin: 6px 0; }
+.invoapi-create input[type=number], .invoapi-create input[type=date] { width: 160px; }
+@media (max-width: 782px) {
+	.invoapi-toolbar .search-box input { width: 100%; }
+	.invoapi-table .column-primary { width: auto; }
+}
+
+/* Design sub-tab */
+.invoapi-design { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+@media (min-width: 1300px) { .invoapi-design { grid-template-columns: minmax(0, 1fr) minmax(380px, 46%); } }
+.invoapi-preview { position: sticky; top: 46px; align-self: start; }
+.invoapi-preview-frame { position: relative; background: #fff; border: 1px solid #c3c4c7; box-shadow: 0 1px 3px rgba(0, 0, 0, .08); aspect-ratio: 210 / 297; }
+.invoapi-preview-frame iframe { width: 100%; height: 100%; border: 0; }
+.invoapi-preview-status { position: absolute; top: 8px; right: 8px; background: rgba(255, 255, 255, .92); padding: 2px 8px; border-radius: 3px; font-size: 12px; color: #50575e; }
+.invoapi-design .form-table textarea { width: 100%; max-width: 520px; }
